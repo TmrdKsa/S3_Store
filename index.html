@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S3 Store - منصة المصادقة المتكاملة</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Cairo', sans-serif; background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%); }
+        .navbar { background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 1rem 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .nav-content { display: flex; justify-content: space-between; align-items: center; }
+        .logo { color: white; font-size: 24px; font-weight: bold; }
+        .nav-links a { color: white; text-decoration: none; margin-left: 20px; padding: 8px 16px; border-radius: 6px; transition: 0.3s; }
+        .nav-links a:hover { background: rgba(255,255,255,0.2); }
+        .hero { padding: 100px 0; text-align: center; color: white; }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; opacity: 0.9; }
+        .btn { padding: 12px 30px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; transition: 0.3s; text-decoration: none; display: inline-block; }
+        .btn-light { background: white; color: #2563eb; }
+        .btn-outline { background: transparent; color: white; border: 2px solid white; }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+        .pricing { padding: 80px 0; background: white; }
+        .pricing h2 { text-align: center; margin-bottom: 50px; font-size: 2.5rem; color: #1e293b; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .pricing-card { background: white; border-radius: 15px; padding: 30px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: 0.3s; }
+        .pricing-card:hover { transform: translateY(-5px); }
+        .price { font-size: 3rem; color: #2563eb; font-weight: bold; }
+        .features { list-style: none; margin: 20px 0; }
+        .features li { margin: 10px 0; padding-right: 20px; position: relative; }
+        .features li:before { content: "✓"; position: absolute; right: 0; color: #10b981; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">S3 Store</div>
+                <div class="nav-links">
+                    <a href="login.html">تسجيل الدخول</a>
+                    <a href="register.html" class="btn btn-outline">سجل الآن</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1>منصة المصادقة المتكاملة</h1>
+            <p>احصل على خدمات المصادقة الموثوقة والآمنة مع دعم كامل للغة العربية ونظام دفع متكامل وآمن</p>
+            <a href="register.html" class="btn btn-light">ابدأ الآن</a>
+        </div>
+    </section>
+
+    <section class="pricing">
+        <div class="container">
+            <h2>اختر الخطة المناسبة لك</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>الخطة الأساسية</h3>
+                    <div class="price">$9<span style="font-size: 1rem;">/شهر</span></div>
+                    <ul class="features">
+                        <li>حتى 100 مصادقة شهرياً</li>
+                        <li>دعم فني محدود</li>
+                        <li>لوحة تحكم أساسية</li>
+                    </ul>
+                    <button class="btn" style="background: #2563eb; color: white; width: 100%;">اختر الخطة</button>
+                </div>
+                
+                <div class="pricing-card" style="border: 2px solid #2563eb;">
+                    <h3>الخطة المتقدمة</h3>
+                    <div class="price">$29<span style="font-size: 1rem;">/شهر</span></div>
+                    <ul class="features">
+                        <li>حتى 1000 مصادقة شهرياً</li>
+                        <li>دعم فني كامل</li>
+                        <li>تقارير متقدمة</li>
+                        <li>API للمطورين</li>
+                    </ul>
+                    <button class="btn" style="background: #2563eb; color: white; width: 100%;">اختر الخطة</button>
+                </div>
+                
+                <div class="pricing-card">
+                    <h3>الخطة المؤسسية</h3>
+                    <div class="price">$99<span style="font-size: 1rem;">/شهر</span></div>
+                    <ul class="features">
+                        <li>مصادقات غير محدودة</li>
+                        <li>دعم مخصص 24/7</li>
+                        <li>خوادم مخصصة</li>
+                        <li>تخصيص كامل</li>
+                    </ul>
+                    <button class="btn" style="background: #2563eb; color: white; width: 100%;">تواصل معنا</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

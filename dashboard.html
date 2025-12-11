@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - Sellauth</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Cairo', sans-serif; background: #f8fafc; }
+        .sidebar { position: fixed; right: 0; top: 0; width: 250px; height: 100vh; background: #1e293b; color: white; padding: 20px; }
+        .logo { font-size: 24px; font-weight: bold; margin-bottom: 30px; text-align: center; }
+        .nav-menu { list-style: none; }
+        .nav-menu li { margin-bottom: 10px; }
+        .nav-menu a { color: #cbd5e1; text-decoration: none; padding: 12px 16px; display: block; border-radius: 8px; transition: 0.3s; }
+        .nav-menu a:hover, .nav-menu a.active { background: #2563eb; color: white; }
+        .main-content { margin-right: 250px; padding: 20px; }
+        .header { background: white; padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 30px; }
+        .stat-card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .stat-number { font-size: 2.5rem; font-weight: bold; color: #2563eb; }
+        .stat-label { color: #6b7280; margin-top: 5px; }
+        .btn { padding: 10px 20px; background: #2563eb; color: white; border: none; border-radius: 6px; cursor: pointer; text-decoration: none; display: inline-block; }
+        .danger { background: #ef4444; }
+        .success { background: #10b981; }
+        .user-info { display: flex; align-items: center; gap: 15px; }
+        .user-avatar { width: 40px; height: 40px; background: #2563eb; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">Sellauth</div>
+        <ul class="nav-menu">
+            <li><a href="#" class="active">📊 لوحة التحكم</a></li>
+            <li><a href="#">👤 الملف الشخصي</a></li>
+            <li><a href="#">💳 المدفوعات</a></li>
+            <li><a href="#">📈 الاشتراكات</a></li>
+            <li><a href="#">⚙️ الإعدادات</a></li>
+            <li><a href="index.html">🚫 تسجيل الخروج</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <div class="user-info">
+                <div class="user-avatar">أ</div>
+                <div>
+                    <h3>أهلاً وسهلاً، أحمد!</h3>
+                    <p style="color: #6b7280;">آخر دخول: منذ 5 دقائق</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">42</div>
+                <div class="stat-label">عملية مصادقة هذا الشهر</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">29</div>
+                <div class="stat-label">يوم متبقي في اشتراكك</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">$29</div>
+                <div class="stat-label">قيمة الاشتراك الشهري</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">فعال</div>
+                <div class="stat-label">حالة الحساب</div>
+            </div>
+        </div>
+
+        <div style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+            <h3 style="margin-bottom: 20px;">الإجراءات السريعة</h3>
+            <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                <button class="btn">تحديث الاشتراك</button>
+                <button class="btn success">إضافة مصادقة جديدة</button>
+                <button class="btn">عرض الفواتير</button>
+                <button class="btn danger">إلغاء الاشتراك</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
